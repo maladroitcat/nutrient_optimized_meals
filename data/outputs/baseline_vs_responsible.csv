@@ -1,0 +1,3 @@
+avg_nutrition_score,mean_abs_calorie_error,mean_sodium_overage,intra_list_diversity,allergy_violation_rate,dietary_violation_rate,repetition_rate,catalogue_coverage,system
+0.7140226057900421,163.35519444444446,201.93154166666667,0.9191164614543431,0.0,0.0,0.0,0.3103448275862069,baseline
+0.7102727766848093,165.76075,206.84959722222223,0.935088165474358,0.0,0.0,0.0,0.3103448275862069,responsible

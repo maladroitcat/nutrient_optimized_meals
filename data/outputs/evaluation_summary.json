@@ -1,0 +1,27 @@
+{
+  "systems": [
+    {
+      "avg_nutrition_score": 0.7140226057900421,
+      "mean_abs_calorie_error": 163.35519444444446,
+      "mean_sodium_overage": 201.93154166666667,
+      "intra_list_diversity": 0.9191164614543431,
+      "allergy_violation_rate": 0.0,
+      "dietary_violation_rate": 0.0,
+      "repetition_rate": 0.0,
+      "catalogue_coverage": 0.3103448275862069,
+      "system": "baseline"
+    },
+    {
+      "avg_nutrition_score": 0.7102727766848093,
+      "mean_abs_calorie_error": 165.76075,
+      "mean_sodium_overage": 206.84959722222223,
+      "intra_list_diversity": 0.935088165474358,
+      "allergy_violation_rate": 0.0,
+      "dietary_violation_rate": 0.0,
+      "repetition_rate": 0.0,
+      "catalogue_coverage": 0.3103448275862069,
+      "system": "responsible"
+    }
+  ],
+  "notes": "Both systems apply identical hard constraints. Responsible ranking adds diversity-aware reranking."
+}
