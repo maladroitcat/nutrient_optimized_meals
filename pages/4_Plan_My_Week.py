@@ -14,6 +14,8 @@ from recommender.schemas import RecommendationResult
 
 
 def main() -> None:
+    """Render the seven-day meal planner and weekly repeat summary."""
+
     apply_nom_theme()
     init_session_state()
     if not st.session_state.profile_complete:

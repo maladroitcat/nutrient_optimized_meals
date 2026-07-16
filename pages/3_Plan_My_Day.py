@@ -12,6 +12,8 @@ from recommender.schemas import RecommendationResult
 
 
 def main() -> None:
+    """Render the greedy daily meal planner."""
+
     apply_nom_theme()
     init_session_state()
     if not st.session_state.profile_complete:

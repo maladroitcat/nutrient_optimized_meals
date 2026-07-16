@@ -176,6 +176,8 @@ def render_profile_summary(profile: UserProfile) -> None:
 
 
 def _ensure_draft_answers() -> None:
+    """Seed onboarding draft answers from the current saved profile."""
+
     profile: UserProfile = st.session_state.profile
     defaults = {
         "daily_calories": int(profile.daily_calories),
@@ -199,6 +201,8 @@ def _ensure_draft_answers() -> None:
 
 
 def _render_question_step(step: dict) -> bool:
+    """Render one wizard question and handle back/next navigation."""
+
     answers = st.session_state.onboarding_answers
     key = step["key"]
 
@@ -227,6 +231,8 @@ def _render_question_step(step: dict) -> bool:
 
 
 def _render_input(step: dict, current_value, answers: dict):
+    """Render the Streamlit input widget for a question definition."""
+
     kind = step["kind"]
     key = step["key"]
     widget_key = f"input_{key}"
@@ -272,6 +278,8 @@ def _render_input(step: dict, current_value, answers: dict):
 
 
 def _save_answer(step: dict, value) -> None:
+    """Persist the current question answer into session draft state."""
+
     answers = st.session_state.onboarding_answers
     if step["kind"] == "allergies":
         answers["allergies"] = value["selected"]
@@ -284,6 +292,8 @@ def _save_answer(step: dict, value) -> None:
 
 
 def _answer_is_valid(step: dict) -> bool:
+    """Return whether the current answer satisfies required setup rules."""
+
     if step["key"] == "allergies":
         answers = st.session_state.onboarding_answers
         return bool(answers.get("no_allergies")) or bool(answers.get("allergies"))
@@ -291,6 +301,8 @@ def _answer_is_valid(step: dict) -> bool:
 
 
 def _render_answer_chips() -> None:
+    """Show a compact summary of important answers collected so far."""
+
     answers = st.session_state.onboarding_answers
     chips = []
     if answers.get("daily_calories"):
@@ -306,6 +318,8 @@ def _render_answer_chips() -> None:
 
 
 def _render_review_step() -> bool:
+    """Render the final review screen and save the completed profile."""
+
     st.markdown("### Looks good?")
     answers = st.session_state.onboarding_answers
     _render_macro_warning(answers)
@@ -328,6 +342,8 @@ def _render_review_step() -> bool:
 
 
 def _render_macro_warning(answers: dict) -> None:
+    """Warn when macro targets imply calories far from the calorie goal."""
+
     macro_values = [answers.get("protein_g"), answers.get("carbs_g"), answers.get("fat_g")]
     if any(value is None for value in macro_values):
         return
@@ -341,6 +357,8 @@ def _render_macro_warning(answers: dict) -> None:
 
 
 def _profile_from_answers(answers: dict) -> UserProfile:
+    """Convert wizard draft answers into a normalized user profile."""
+
     normalized_other = {normalize_allergen(value) for value in parse_csv_terms(str(answers.get("other_allergies", "")))}
     normalized_allergies = {normalize_allergen(value) for value in answers.get("allergies", [])}.union(normalized_other)
     dietary_pattern = answers.get("dietary_pattern") or "None"
@@ -363,18 +381,24 @@ def _profile_from_answers(answers: dict) -> UserProfile:
 
 
 def _optional_float(value) -> float | None:
+    """Convert optional numeric input to float while preserving skipped values."""
+
     if value in (None, ""):
         return None
     return float(value)
 
 
 def _goal_line(label: str, value: float | None, unit: str, prefix: str = "") -> str:
+    """Format one nutrition goal for the profile summary."""
+
     if value is None:
         return f"**{label}:** no target"
     return f"**{label}:** {prefix}{value:.0f} {unit}"
 
 
 def _format_terms(values: set[str], empty: str = "No preference") -> str:
+    """Format a set of user-entered terms for display."""
+
     if not values:
         return empty
     return ", ".join(sorted(values))

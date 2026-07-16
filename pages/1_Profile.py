@@ -10,6 +10,8 @@ from app.state import init_session_state
 
 
 def main() -> None:
+    """Render profile review and restart controls."""
+
     apply_nom_theme()
     init_session_state()
     st.title("Your Nutrient Optimized Meals Setup")

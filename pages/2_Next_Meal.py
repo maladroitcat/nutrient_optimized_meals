@@ -13,6 +13,8 @@ from recommender.targets import remaining_daily_targets, target_for_next_meal
 
 
 def main() -> None:
+    """Render the next-meal recommender workflow."""
+
     apply_nom_theme()
     init_session_state()
     if not st.session_state.profile_complete:

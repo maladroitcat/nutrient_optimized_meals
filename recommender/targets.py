@@ -72,6 +72,8 @@ def profile_targets(profile: UserProfile) -> dict[str, float | None]:
 
 
 def _remaining_optional(target: float | None, consumed: float) -> float | None:
+    """Calculate remaining value while preserving skipped optional targets."""
+
     if target is None:
         return None
     return max(target - consumed, 0)

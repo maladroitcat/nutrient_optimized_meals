@@ -68,6 +68,8 @@ def apply_nom_theme() -> None:
 
 
 def render_disclaimer() -> None:
+    """Render the app-wide educational-use disclaimer."""
+
     st.caption(DISCLAIMER)
 
 
@@ -129,6 +131,8 @@ def render_totals(totals: dict[str, float], profile: UserProfile) -> None:
 
 
 def recipe_lookup(recipes: pd.DataFrame, recipe_id: str) -> dict | None:
+    """Return one recipe record by ID, or None when it is missing."""
+
     match = recipes[recipes["recipe_id"] == recipe_id]
     if match.empty:
         return None

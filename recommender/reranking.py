@@ -12,10 +12,14 @@ class DiversityReranker:
     """Greedy MMR reranker."""
 
     def __init__(self, config: ScoringConfig = DEFAULT_CONFIG, recipe_matrix=None):
+        """Store reranking settings and optional recipe text matrix."""
+
         self.config = config
         self.recipe_matrix = recipe_matrix
 
     def rerank(self, scored: pd.DataFrame, top_k: int = 5, existing: list[pd.Series] | None = None) -> pd.DataFrame:
+        """Select top recipes using relevance penalized by similarity."""
+
         if scored.empty:
             return scored
         selected_rows: list[pd.Series] = list(existing or [])
@@ -52,4 +56,3 @@ class DiversityReranker:
         result = scored.loc[chosen_indices].copy()
         result["reranked_position"] = range(1, len(result) + 1)
         return result.reset_index(drop=True)
-

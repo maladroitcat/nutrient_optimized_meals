@@ -60,9 +60,10 @@ def generate_synthetic_users(count: int = 120, seed: int = 42, output_path: str 
 
 
 def main() -> None:
+    """Generate synthetic users when the script is executed directly."""
+
     generate_synthetic_users()
 
 
 if __name__ == "__main__":
     main()
-

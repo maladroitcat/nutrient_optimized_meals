@@ -7,6 +7,8 @@ import plotly.express as px
 
 
 def metric_bar_chart(comparison: pd.DataFrame):
+    """Build a grouped bar chart comparing evaluation metrics by system."""
+
     metrics = [
         "avg_nutrition_score",
         "intra_list_diversity",
@@ -20,6 +22,8 @@ def metric_bar_chart(comparison: pd.DataFrame):
 
 
 def tradeoff_chart(tradeoff: pd.DataFrame):
+    """Build a relevance-diversity tradeoff chart across MMR settings."""
+
     return px.line(
         tradeoff,
         x="intra_list_diversity",
@@ -28,4 +32,3 @@ def tradeoff_chart(tradeoff: pd.DataFrame):
         markers=True,
         title="Relevance-diversity tradeoff by MMR lambda",
     )
-

@@ -94,6 +94,8 @@ def evaluate(output_dir: str = "data/outputs") -> dict:
 
 
 def row_to_profile(row: pd.Series) -> UserProfile:
+    """Convert one synthetic user row into a UserProfile."""
+
     return UserProfile(
         daily_calories=float(row["daily_calories"]),
         protein_g=float(row["protein_g"]),
@@ -111,6 +113,8 @@ def row_to_profile(row: pd.Series) -> UserProfile:
 
 
 def row_to_state(row: pd.Series) -> DailyNutritionState:
+    """Convert one synthetic user row into consumed nutrition state."""
+
     return DailyNutritionState(
         calories_consumed=float(row["calories_consumed"]),
         protein_consumed_g=float(row["protein_consumed_g"]),
@@ -123,6 +127,8 @@ def row_to_state(row: pd.Series) -> DailyNutritionState:
 
 
 def score_recommendations(engine: RecommendationEngine, recs: list[RecommendationResult], target: dict[str, float]) -> dict[str, float]:
+    """Calculate aggregate evaluation metrics for a recommendation list."""
+
     if not recs:
         return {
             "avg_nutrition_score": 0,
@@ -155,9 +161,10 @@ def score_recommendations(engine: RecommendationEngine, recs: list[Recommendatio
 
 
 def main() -> None:
+    """Run evaluation when the script is executed directly."""
+
     evaluate()
 
 
 if __name__ == "__main__":
     main()
-

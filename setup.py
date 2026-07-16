@@ -8,6 +8,8 @@ from scripts.generate_synthetic_users import generate_synthetic_users
 
 
 def main() -> None:
+    """Build all local data artifacts used by the app and evaluation."""
+
     build_features()
     generate_synthetic_users()
     evaluate()
@@ -15,4 +17,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

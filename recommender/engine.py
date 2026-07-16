@@ -18,6 +18,8 @@ class RecommendationEngine:
     """NOM content-based recommendation engine."""
 
     def __init__(self, recipes: pd.DataFrame, config: ScoringConfig = DEFAULT_CONFIG):
+        """Initialize scoring, filtering, vector search, and reranking helpers."""
+
         self.recipes = recipes.reset_index(drop=True).copy()
         if "catalogue_index" not in self.recipes:
             self.recipes["catalogue_index"] = self.recipes.index
@@ -32,6 +34,8 @@ class RecommendationEngine:
 
     @classmethod
     def from_processed(cls, path: str = DATA_PROCESSED_PATH) -> "RecommendationEngine":
+        """Load a processed recipe CSV and create a recommendation engine."""
+
         recipes = pd.read_csv(path)
         for column in ["ingredient_list", "allergen_list", "tag_list"]:
             recipes[column] = recipes[column].apply(_deserialize_list)
@@ -49,6 +53,8 @@ class RecommendationEngine:
         feedback_weights: dict[str, dict[str, float]] | None = None,
         responsible: bool = True,
     ) -> list[Result]:
+        """Filter, score, rerank, and return recommendation results."""
+
         candidates, active = self.constraint_filter.filter(
             self.recipes,
             profile,
@@ -100,6 +106,8 @@ class RecommendationEngine:
         target: dict[str, float],
         feedback_weights: dict[str, dict[str, float]],
     ) -> pd.DataFrame:
+        """Compute nutrition, preference, convenience, and base scores."""
+
         rows = []
         for _, recipe in candidates.iterrows():
             nutrition = self.nutrition_scorer.score(recipe, target, self.recipes)
@@ -119,6 +127,8 @@ class RecommendationEngine:
         return pd.DataFrame(rows)
 
     def _load_vectorizer(self) -> None:
+        """Load the saved TF-IDF vectorizer and recipe matrix when available."""
+
         try:
             self.vectorizer = joblib.load(VECTORIZER_PATH)
             self.recipe_matrix = self.vectorizer.transform(self.recipes["searchable_text"].fillna(""))
@@ -128,9 +138,10 @@ class RecommendationEngine:
 
 
 def _deserialize_list(value: object) -> list[str]:
+    """Deserialize pipe-delimited CSV cells into lists."""
+
     if isinstance(value, list):
         return value
     if value is None or str(value).lower() == "nan" or str(value) == "":
         return []
     return [part for part in str(value).split("|") if part]
-

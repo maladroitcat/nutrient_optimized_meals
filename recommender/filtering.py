@@ -21,6 +21,8 @@ class ConstraintFilter:
         max_weekly_repeats: int = 2,
         exclude_recipe_ids: set[str] | None = None,
     ) -> tuple[pd.DataFrame, list[str]]:
+        """Apply hard constraints and return remaining recipes plus labels."""
+
         filtered = recipes.copy()
         active: list[str] = []
 
@@ -63,6 +65,8 @@ class ConstraintFilter:
 
     @staticmethod
     def _filter_dietary(recipes: pd.DataFrame, dietary_pattern: str) -> pd.DataFrame:
+        """Keep only recipes compatible with the selected dietary pattern."""
+
         pattern = dietary_pattern or "None"
         if pattern == "None":
             return recipes
@@ -86,4 +90,3 @@ def contains_food(recipe: pd.Series, food: str) -> bool:
     fields.update(recipe.get("tag_list", []))
     fields.update(normalize_text(recipe.get("recipe_name", "")).split())
     return token in fields
-

@@ -109,9 +109,10 @@ def write_validation_summary(recipes: pd.DataFrame) -> None:
 
 
 def main() -> None:
+    """Build recipe features when the script is executed directly."""
+
     build_features()
 
 
 if __name__ == "__main__":
     main()
-

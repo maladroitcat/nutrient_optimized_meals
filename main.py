@@ -18,6 +18,8 @@ from scripts.build_features import build_features
 
 @st.cache_data
 def load_recipes() -> pd.DataFrame:
+    """Load processed recipes, building feature data first if needed."""
+
     if not Path(DATA_PROCESSED_PATH).exists():
         build_features()
     recipes = pd.read_csv(DATA_PROCESSED_PATH)
@@ -28,16 +30,22 @@ def load_recipes() -> pd.DataFrame:
 
 @st.cache_resource
 def load_engine() -> RecommendationEngine:
+    """Create and cache the recommendation engine for the app session."""
+
     return RecommendationEngine(load_recipes())
 
 
 def profile_compatible_recipes(recipes: pd.DataFrame) -> pd.DataFrame:
+    """Return recipes that satisfy the active profile's hard constraints."""
+
     profile = st.session_state.profile
     filtered, _ = ConstraintFilter().filter(recipes, profile)
     return filtered
 
 
 def setup_page() -> None:
+    """Render the gated onboarding page shown before profile completion."""
+
     logo_col, title_col = st.columns([1, 3], vertical_alignment="center")
     logo_col.image(LOGO_PATH, width=180)
     title_col.title("Nutrient Optimized Meals")
@@ -55,6 +63,8 @@ def setup_page() -> None:
 
 
 def dashboard_page() -> None:
+    """Render the post-onboarding home dashboard."""
+
     recipes = profile_compatible_recipes(load_recipes())
 
     st.success("You’re all set. What should Nutrient Optimized Meals help with first?")
@@ -97,6 +107,8 @@ def dashboard_page() -> None:
 
 
 def main() -> None:
+    """Configure Streamlit navigation and run the selected page."""
+
     st.set_page_config(page_title="Nutrient Optimized Meals", page_icon=LOGO_PATH, layout="wide")
     apply_nom_theme()
     init_session_state()

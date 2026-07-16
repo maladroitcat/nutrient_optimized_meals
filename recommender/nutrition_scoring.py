@@ -11,9 +11,13 @@ class NutritionScorer:
     """Score nutrition fit against a meal target."""
 
     def __init__(self, config: ScoringConfig = DEFAULT_CONFIG):
+        """Store scoring weights and numeric constants."""
+
         self.config = config
 
     def score(self, recipe: pd.Series, target: dict[str, float | None], catalogue: pd.DataFrame) -> dict[str, float]:
+        """Score one recipe against the active nutrition target."""
+
         scores = {
             "calories": self._bounded(recipe["calories_kcal"], target.get("calories", 0)),
             "protein": self._minimum(recipe["protein_g"], target.get("protein", 0)),
@@ -29,6 +33,8 @@ class NutritionScorer:
         return {key: clamp(value) for key, value in scores.items()}
 
     def _bounded(self, value: float, target: float | None) -> float:
+        """Score nutrients that should land close to a target value."""
+
         if target is None or target <= self.config.epsilon:
             return 1.0
         relative_error = abs(value - target) / max(target, self.config.epsilon)
@@ -38,6 +44,8 @@ class NutritionScorer:
         return score
 
     def _minimum(self, value: float, target: float | None) -> float:
+        """Score nutrients where meeting at least the target is preferred."""
+
         if target is None or target <= self.config.epsilon:
             return 1.0
         if value <= target:
@@ -46,6 +54,8 @@ class NutritionScorer:
         return max(0.75, 1.0 - 0.20 * overshoot_ratio)
 
     def _sodium(self, value: float, allowance: float | None, catalogue: pd.DataFrame) -> float:
+        """Score sodium against an allowance or relative catalogue level."""
+
         if allowance is None:
             return 1.0
         if allowance > self.config.epsilon:

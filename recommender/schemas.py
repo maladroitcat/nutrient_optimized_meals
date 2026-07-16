@@ -9,6 +9,8 @@ from typing import Any
 
 @dataclass
 class UserProfile:
+    """User setup values used for filtering, scoring, and planning."""
+
     daily_calories: float = 2000
     protein_g: float | None = None
     carbs_g: float | None = None
@@ -26,6 +28,8 @@ class UserProfile:
 
 @dataclass
 class DailyNutritionState:
+    """Nutrition already consumed during the current day."""
+
     calories_consumed: float = 0
     protein_consumed_g: float = 0
     carbs_consumed_g: float = 0
@@ -37,6 +41,8 @@ class DailyNutritionState:
 
 @dataclass
 class FeedbackEvent:
+    """Structured record of a user feedback action."""
+
     user_id: str
     recipe_id: str
     meal_slot_id: str
@@ -48,6 +54,8 @@ class FeedbackEvent:
 
 @dataclass
 class MealSlot:
+    """One planned meal position in a day or week."""
+
     slot_id: str
     display_name: str
     day_index: int | None = None
@@ -58,6 +66,8 @@ class MealSlot:
 
 @dataclass
 class MealPlan:
+    """Container for a planned set of meal slots and nutrition totals."""
+
     mode: str
     slots: list[MealSlot]
     nutrition_totals: dict[str, float] = field(default_factory=dict)
@@ -65,6 +75,8 @@ class MealPlan:
 
 @dataclass
 class RecommendationResult:
+    """Successful recommendation with recipe data, scores, and explanation."""
+
     recipe_id: str
     recipe: dict[str, Any]
     scores: dict[str, float]
@@ -73,6 +85,8 @@ class RecommendationResult:
 
 @dataclass
 class NoRecommendationResult:
+    """Fallback result returned when no recipe satisfies the active constraints."""
+
     reason: str
     active_constraints: list[str]
     suggestions: list[str]
