@@ -1,0 +1,59 @@
+recipe_id,recipe_name,meal_type,cuisine,dietary_pattern,primary_protein,served,ingredients,allergens,calories_kcal,protein_g,carbs_g,fat_g,fiber_g,sodium_mg,estimated_cost_usd,prep_minutes,difficulty_1_to_3,tags
+B001,Berry Almond Overnight Oats,Breakfast,American,Vegetarian,oats,cold,rolled oats|Greek yogurt|blueberries|almond butter|chia seeds,tree_nuts|milk,410,24,49,14,11,230,3.25,5,1,high_fiber|meal_prep|cold
+B002,Peanut Butter Banana Oats,Breakfast,American,Vegan,oats,hot,rolled oats|banana|peanut butter|soy milk|cinnamon,peanuts|soy,445,18,62,16,10,260,2.6,8,1,high_fiber|budget
+B003,Spinach Feta Egg Wrap,Breakfast,Mediterranean,Vegetarian,eggs,hot,whole wheat tortilla|eggs|spinach|feta|tomato,eggs|milk|wheat,390,25,35,17,7,690,4.25,10,2,high_protein|portable
+B004,Tofu Scramble Breakfast Bowl,Breakfast,American,Vegan,tofu,hot,tofu|potatoes|spinach|bell pepper|nutritional yeast,soy,430,27,48,15,9,520,3.8,18,2,high_protein|high_fiber
+B005,Smoked Salmon Avocado Toast,Breakfast,Nordic,Pescatarian,salmon,cold,whole grain bread|smoked salmon|avocado|cucumber|lemon,fish|wheat,465,26,39,23,9,980,5.5,8,1,omega_3|quick
+B006,Greek Yogurt Crunch Bowl,Breakfast,Mediterranean,Vegetarian,yogurt,cold,Greek yogurt|strawberries|pumpkin seeds|granola|honey,milk|wheat,360,28,43,10,6,170,3.75,4,1,high_protein|quick
+B007,Chickpea Breakfast Hash,Breakfast,Middle Eastern,Vegan,chickpeas,hot,chickpeas|sweet potato|kale|onion|tahini,sesame,480,20,69,15,15,510,3.4,22,2,high_fiber|plant_based
+B008,Cottage Cheese Pineapple Bowl,Breakfast,American,Vegetarian,cottage cheese,cold,cottage cheese|pineapple|walnuts|flaxseed,milk|tree_nuts,350,30,31,13,6,480,4.1,3,1,high_protein|quick
+B009,Black Bean Breakfast Tacos,Breakfast,Mexican,Vegetarian,black beans,hot,corn tortillas|black beans|eggs|salsa|avocado,eggs,505,27,62,18,16,720,3.9,18,2,high_protein|high_fiber
+B010,Apple Cinnamon Quinoa Porridge,Breakfast,South American,Vegan,quinoa,hot,quinoa|apple|oat milk|raisins|sunflower seeds,,420,15,66,12,10,160,3.2,15,1,high_fiber|gluten_free
+B011,Turkey Sweet Potato Breakfast Bowl,Breakfast,American,None,turkey,hot,lean turkey|sweet potato|egg whites|spinach|salsa,eggs,455,38,45,13,8,640,4.8,20,2,high_protein|gluten_free
+B012,Mushroom Swiss Egg Bites,Breakfast,American,Vegetarian,eggs,hot,eggs|egg whites|mushrooms|Swiss cheese|chives,eggs|milk,315,31,8,18,2,560,4.0,25,2,low_carb|high_protein
+L001,Mediterranean Chickpea Quinoa Bowl,Lunch,Mediterranean,Vegan,chickpeas,cold,quinoa|chickpeas|cucumber|tomato|parsley|tahini,sesame,540,23,72,18,16,590,4.75,20,2,high_fiber|meal_prep
+L002,Grilled Chicken Farro Salad,Lunch,Mediterranean,None,chicken,cold,chicken breast|farro|arugula|tomato|olives|lemon,wheat,560,44,58,17,10,680,6.25,25,2,high_protein|whole_grain
+L003,Lentil Walnut Lettuce Cups,Lunch,American,Vegan,lentils,cold,lentils|walnuts|celery|carrot|lettuce|mustard,tree_nuts,430,19,49,18,14,520,4.2,18,2,high_fiber|plant_based
+L004,Tuna White Bean Salad,Lunch,Mediterranean,Pescatarian,tuna,cold,tuna|white beans|red onion|celery|parsley|olive oil,fish,470,39,39,17,11,760,5.5,12,1,high_protein|high_fiber
+L005,Tempeh Peanut Noodle Bowl,Lunch,Thai,Vegan,tempeh,cold,tempeh|rice noodles|cabbage|carrot|peanut sauce,peanuts|soy,610,31,73,23,10,890,5.25,25,2,high_protein|plant_based
+L006,Turkey Avocado Wrap,Lunch,American,None,turkey,cold,whole wheat wrap|turkey breast|avocado|lettuce|tomato|mustard,wheat,490,36,45,19,9,940,5.1,8,1,portable|high_protein
+L007,Falafel Hummus Pita,Lunch,Middle Eastern,Vegan,chickpeas,hot,whole wheat pita|falafel|hummus|cucumber|tomato|greens,wheat|sesame,590,22,78,22,15,980,4.8,20,2,high_fiber|plant_based
+L008,Salmon Brown Rice Bowl,Lunch,Japanese,Pescatarian,salmon,hot,salmon|brown rice|edamame|cucumber|carrot|tamari,fish|soy,625,41,64,22,10,860,7.25,25,2,high_protein|omega_3
+L009,Black Bean Sweet Potato Burrito Bowl,Lunch,Mexican,Vegan,black beans,hot,black beans|sweet potato|brown rice|corn|salsa|avocado,,600,21,94,17,20,720,4.3,28,2,high_fiber|gluten_free
+L010,Caprese Chicken Pasta Salad,Lunch,Italian,None,chicken,cold,chicken breast|whole wheat pasta|mozzarella|tomato|basil,milk|wheat,585,45,57,18,8,730,6.1,22,2,high_protein|meal_prep
+L011,Egg Salad Crunch Box,Lunch,American,Vegetarian,eggs,cold,eggs|Greek yogurt|celery|whole grain crackers|grapes,eggs|milk|wheat,440,26,43,19,6,650,4.6,10,1,portable|quick
+L012,Spicy Tofu Edamame Bowl,Lunch,Korean,Vegan,tofu,hot,tofu|edamame|brown rice|broccoli|gochujang,soy|wheat,570,32,70,19,13,1020,5.0,22,2,high_protein|high_fiber
+L013,Shrimp Mango Grain Bowl,Lunch,Caribbean,Pescatarian,shrimp,cold,shrimp|quinoa|mango|black beans|cabbage|lime,shellfish,525,36,68,12,12,780,6.5,18,2,high_protein|colorful
+L014,Roasted Vegetable Goat Cheese Wrap,Lunch,Mediterranean,Vegetarian,goat cheese,cold,whole wheat wrap|zucchini|bell pepper|goat cheese|hummus,milk|wheat|sesame,510,19,58,22,10,810,4.9,25,2,vegetable_forward|portable
+L015,Chicken Caesar Kale Salad,Lunch,American,None,chicken,cold,chicken breast|kale|romaine|parmesan|whole grain croutons,milk|wheat|eggs|fish,475,46,28,20,8,990,6.2,15,1,high_protein|low_carb
+L016,Red Lentil Coconut Soup,Lunch,Indian,Vegan,lentils,hot,red lentils|light coconut milk|tomato|spinach|spices,,465,22,62,15,17,620,3.7,30,2,high_fiber|one_pot
+L017,Pesto White Bean Sandwich,Lunch,Italian,Vegetarian,white beans,cold,whole grain bread|white beans|pesto|spinach|tomato,milk|tree_nuts|wheat,520,23,68,18,13,870,4.3,10,1,high_fiber|portable
+L018,Turkey Chili Stuffed Potato,Lunch,American,None,turkey,hot,baked potato|turkey chili|Greek yogurt|scallions,milk,560,42,67,14,11,790,5.6,20,2,high_protein|comfort_food
+D001,Sheet Pan Lemon Herb Chicken,Dinner,Mediterranean,None,chicken,hot,chicken breast|potatoes|green beans|lemon|olive oil,,620,49,55,22,9,610,6.8,35,2,high_protein|sheet_pan
+D002,Ginger Tofu Vegetable Stir Fry,Dinner,Chinese,Vegan,tofu,hot,tofu|broccoli|snap peas|brown rice|ginger|tamari,soy,560,28,73,17,12,890,4.75,25,2,plant_based|high_fiber
+D003,Baked Salmon with Lentils,Dinner,French,Pescatarian,salmon,hot,salmon|green lentils|carrots|spinach|Dijon mustard,fish,650,48,49,28,15,720,8.2,35,2,omega_3|high_fiber
+D004,Turkey Meatballs with Whole Wheat Orzo,Dinner,Italian,None,turkey,hot,turkey meatballs|whole wheat orzo|tomato sauce|spinach,eggs|wheat|milk,670,47,74,20,10,980,6.4,35,3,high_protein|family_friendly
+D005,Chickpea Spinach Curry,Dinner,Indian,Vegan,chickpeas,hot,chickpeas|spinach|tomato|light coconut milk|brown rice,,610,21,92,18,18,740,4.2,30,2,high_fiber|plant_based
+D006,Shrimp Fajita Skillet,Dinner,Mexican,Pescatarian,shrimp,hot,shrimp|bell peppers|onion|corn tortillas|avocado,shellfish,575,39,60,19,12,910,6.75,25,2,high_protein|gluten_free
+D007,Beef Broccoli Soba Bowl,Dinner,Japanese,None,beef,hot,lean beef|broccoli|soba noodles|mushrooms|sesame,wheat|soy|sesame,640,42,69,22,9,1080,7.4,25,2,high_protein|quick
+D008,Tempeh Taco Skillet,Dinner,Mexican,Vegan,tempeh,hot,tempeh|black beans|corn|tomato|brown rice|spices,soy,625,34,85,19,19,780,4.9,25,2,high_protein|high_fiber
+D009,Pesto Cod with Roasted Vegetables,Dinner,Italian,Pescatarian,cod,hot,cod|pesto|zucchini|tomato|farro,fish|milk|tree_nuts|wheat,590,46,51,21,8,660,8.0,30,2,high_protein|vegetable_forward
+D010,Lentil Mushroom Shepherd's Pie,Dinner,British,Vegan,lentils,hot,lentils|mushrooms|peas|carrots|mashed potatoes,,630,25,101,15,20,770,4.6,45,3,high_fiber|comfort_food
+D011,Chicken Peanut Lettuce Wraps,Dinner,Thai,None,chicken,hot,ground chicken|lettuce|carrot|water chestnuts|peanut sauce,peanuts|soy,490,43,32,21,7,960,5.9,22,2,high_protein|low_carb
+D012,Vegetable Lasagna Roll-Ups,Dinner,Italian,Vegetarian,ricotta,hot,whole wheat lasagna|ricotta|spinach|zucchini|tomato sauce,milk|wheat|eggs,680,34,82,24,12,1120,5.5,45,3,vegetable_forward|family_friendly
+D013,Harissa Chickpea Couscous,Dinner,North African,Vegan,chickpeas,hot,chickpeas|whole wheat couscous|zucchini|apricots|harissa,wheat,605,24,101,13,17,850,4.4,25,2,high_fiber|plant_based
+D014,Turkey Burger Sweet Potato Plate,Dinner,American,None,turkey,hot,turkey burger|whole grain bun|sweet potato|slaw,wheat|eggs,665,45,73,22,12,940,6.25,35,2,high_protein|family_friendly
+D015,Sesame Edamame Noodle Bowl,Dinner,Japanese,Vegan,edamame,hot,edamame|whole wheat noodles|bok choy|carrot|sesame sauce,soy|wheat|sesame,615,29,82,20,14,990,4.7,22,2,plant_based|high_fiber
+D016,Chicken White Bean Stew,Dinner,Mediterranean,None,chicken,hot,chicken breast|white beans|tomato|kale|herbs,,570,48,54,17,14,720,5.8,35,2,high_protein|high_fiber
+S001,Apple Peanut Butter Protein Box,Snack,American,Vegan,peanuts,cold,apple|peanut butter|roasted chickpeas,peanuts,330,13,39,16,9,240,2.8,3,1,portable|high_fiber
+S002,Greek Yogurt Berry Cup,Snack,Mediterranean,Vegetarian,yogurt,cold,Greek yogurt|mixed berries|chia seeds,milk,220,20,23,6,7,95,2.5,3,1,high_protein|quick
+S003,Hummus Vegetable Snack Plate,Snack,Middle Eastern,Vegan,chickpeas,cold,hummus|carrots|cucumber|whole grain pita,sesame|wheat,310,11,43,12,10,520,2.9,5,1,high_fiber|portable
+S004,Cottage Cheese Tomato Toast,Snack,American,Vegetarian,cottage cheese,cold,whole grain toast|cottage cheese|tomato|pepper,milk|wheat,285,22,31,8,5,480,2.7,5,1,high_protein|quick
+S005,Tuna Cucumber Crackers,Snack,Mediterranean,Pescatarian,tuna,cold,tuna|cucumber|whole grain crackers|Greek yogurt,fish|milk|wheat,300,28,28,8,4,610,3.6,8,1,high_protein|portable
+S006,Roasted Edamame Trail Mix,Snack,Asian,Vegan,edamame,cold,roasted edamame|pumpkin seeds|raisins,soy,295,18,28,14,8,260,2.4,2,1,high_protein|portable
+S007,Egg and Avocado Mini Plate,Snack,American,Vegetarian,eggs,cold,hard boiled eggs|avocado|cherry tomatoes,eggs,305,16,14,22,7,330,3.1,10,1,low_carb|gluten_free
+S008,Chia Mango Pudding,Snack,Tropical,Vegan,chia,cold,chia seeds|mango|oat milk|lime,,280,8,39,11,12,110,2.6,5,1,high_fiber|gluten_free
+S009,Turkey Roll-Up Box,Snack,American,None,turkey,cold,turkey breast|cheese|whole grain crackers|grapes,milk|wheat,340,27,35,10,4,790,3.9,5,1,high_protein|portable
+S010,White Bean Herb Dip Plate,Snack,Mediterranean,Vegan,white beans,cold,white bean dip|bell pepper|celery|whole grain crackers,wheat,315,13,48,9,11,450,2.5,8,1,high_fiber|plant_based
+S011,Chocolate Banana Protein Smoothie,Snack,American,Vegetarian,yogurt,cold,Greek yogurt|banana|cocoa|milk|flaxseed,milk,360,29,48,8,8,180,3.2,5,1,high_protein|quick
+S012,Salmon Avocado Rice Cakes,Snack,Nordic,Pescatarian,salmon,cold,rice cakes|smoked salmon|avocado|cucumber,fish,325,20,30,14,5,820,4.2,5,1,omega_3|quick

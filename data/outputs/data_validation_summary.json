@@ -1,0 +1,27 @@
+{
+  "recipe_count": 58,
+  "meal_type_counts": {
+    "Lunch": 18,
+    "Dinner": 16,
+    "Breakfast": 12,
+    "Snack": 12
+  },
+  "dietary_counts": {
+    "Vegan": 22,
+    "Vegetarian": 14,
+    "None": 13,
+    "Pescatarian": 9
+  },
+  "allergen_tags": [
+    "eggs",
+    "fish",
+    "milk",
+    "peanuts",
+    "sesame",
+    "shellfish",
+    "soy",
+    "tree_nuts",
+    "wheat"
+  ],
+  "synthetic_warning": "Nutrition and allergen data are synthetic prototype estimates."
+}

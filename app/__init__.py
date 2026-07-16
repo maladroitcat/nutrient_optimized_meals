@@ -1,0 +1,2 @@
+"""NOM Streamlit application package."""
+

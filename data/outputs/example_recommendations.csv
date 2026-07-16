@@ -1,0 +1,11 @@
+system,user_id,position,recipe_id,recipe_name,score
+baseline,synthetic_000,1,L011,Egg Salad Crunch Box,0.5048260151028553
+baseline,synthetic_000,2,L003,Lentil Walnut Lettuce Cups,0.49500508938117393
+baseline,synthetic_000,3,L004,Tuna White Bean Salad,0.47387678144327416
+baseline,synthetic_000,4,L016,Red Lentil Coconut Soup,0.47118531287409415
+baseline,synthetic_000,5,L006,Turkey Avocado Wrap,0.4520162442984963
+baseline,synthetic_001,1,L001,Mediterranean Chickpea Quinoa Bowl,0.6310273578347025
+baseline,synthetic_001,2,L007,Falafel Hummus Pita,0.6182146070609185
+baseline,synthetic_001,3,L012,Spicy Tofu Edamame Bowl,0.6007100738005455
+baseline,synthetic_001,4,L005,Tempeh Peanut Noodle Bowl,0.59711536352171
+baseline,synthetic_001,5,L009,Black Bean Sweet Potato Burrito Bowl,0.557385034831901
